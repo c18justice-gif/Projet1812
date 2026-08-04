@@ -1,0 +1,104 @@
+               header{
+                    text-align: left;
+                    display: flex;
+                    justify-content: space-between;padding-top: 20px;
+               }
+               img{padding-top: 30px;
+                    height: 80px
+               }
+               body{text-align: center;}
+               header{border-bottom: 3px solid;color:green}
+               .b1{height: 200px;}
+               h1{color: green;}
+               h2{ color: green;}
+                    section{
+                         text-align: left;
+                    }
+                    li{
+                    background-color:rgba(136, 218, 13, 0.479);
+                    list-style-type: none;
+
+                    }
+                    .li1{
+                         margin-top: 10px
+                    }
+                    .li2{
+                         margin-top: 10px
+                    }
+                    .li3{margin-top: 10px}
+               footer{
+                    background-color: black;
+               color: white;}
+               .p5{border-bottom: 3px solid rgb(216, 9, 61)}
+               .mp3{display: flex;}
+               .pm{width: 100px;border: 3px solid rgba(212, 10, 10, 0.281);
+                    padding-top: 0; border-radius: 100px;}
+               .mp2{background-color: rgba(31, 216, 24, 0.322);
+               margin-right: 10px;padding-top: 20px;border:10px;
+               border-radius: 10px;text-align: center;}
+               .c8{
+                    border-bottom: 3px solid rgba(214, 23, 23, 0.644) ; 
+                    color:green;}
+               .p8{border-bottom: 3px solid rgba(214, 23, 23, 0.644);color:green;}
+               .m8{background-color: green;color: white;}
+               .horaires{width: 100%;border-colbclapse: collapse;
+                    font-family: Arial, sans-serif;}
+               .horaires th{ background-color:#8bc34a; 
+                    color: white;text-align: left;
+               padding: 12px 16px;front: weight 600px;}
+               .horaires td{padding: 10px 16px;
+                    border-bottom: 1px solid #eee;}
+               .mol2{background-color: #b5eb584d;}
+               .n1{text-align: center;}
+               .n2{text-align: left;border-bottom: 3px solid rgb(216, 9, 61)}
+               .entrées{width: 100%;border-colbclapse: collapse;
+                    font-family: Arial, sans-serif;}
+               .entrées th{ background-color:#8bc34a; 
+                    color: white;text-align: left;
+               padding: 12px 16px;front: weight 600px;}
+               .entrées td{padding: 10px 16px;border-bottom: 1px solid #eee;}
+               .entrées td{background-color: #b5eb584d;}
+               .l2{text-align:left;
+                    border-bottom: 3px solid rgba(214, 23, 23, 0.644);color:green;
+               font-size: 30px;}
+                    .plats{width: 100%;border-colbclapse: collapse;
+                    font-family: Arial, sans-serif;}
+               .plats th{ background-color:#8bc34a; color: white;text-align: left;
+               padding: 12px 16px;front: weight 600px;}
+               .plats td{padding: 10px 16px;border-bottom: 1px solid #eee;}
+               .plats td{background-color: #b5eb584d;}
+               .ol{text-align: left; border-bottom: 3px solid rgba(214, 23, 23, 0.644);
+                    color:green;font-size: 30px;}
+                    .desserts{width: 100%;border-colbclapse: collapse;
+                    font-family: Arial, sans-serif;}
+               .desserts th{ background-color:#8bc34a; color: white;text-align: left;
+               padding: 12px 16px;front: weight 600px;}
+               .desserts td{padding: 10px 16px;border-bottom: 1px solid #eee;}
+               .desserts td{background-color: #b5eb584d;}
+               .b3{text-align: left;border-bottom: 3px solid rgb(216, 9, 61); 
+                    color:green;}
+               .contact-form label{display: block;font-weight:bold;color: #333;
+               margin-bottom: 6px;margin-top: 16px;}
+               .contact-form input[type="text"]
+               .contact-form input[type="email"]
+               .contact-form textarea{width: 100%;padding: 10px 12px;
+                    border: 1px solid
+               #ddd;border-radius: 4px;font-size: 15px;box-sizing: border-box;
+               font-family: inherit;}
+               .contact-form textarea{resize: vertical;}
+               .contact-form button{display: block;width: 100%;margin-top: 20px;
+               padding: 14px;background-color: #c2185b;color: white;border: none;
+               border-radius: 4px;font-size: 16px;font-weight: bold;cursor: pointer;}
+               .no3{
+                    display: flex; text-align: center;border: 1px;
+                    border-radius: 10px;
+                    height: 200px; width: 200px;
+               }
+               .lo33{background-color: rgba(17, 223, 69, 0.774);margin-right: 10px; 
+                    padding-left: 20px;padding-right: 20px;
+                    padding-top: 10px; border: 1px; border-radius: 10px
+               }
+               .q1{height:100px; width:100px;border: 2px  solid #c2185b ;
+                    border-radius: 100px;padding-top: 0px;}
+
+                    @media(max-widt:768px)
